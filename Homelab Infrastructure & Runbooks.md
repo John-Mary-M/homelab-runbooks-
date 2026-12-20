@@ -19,13 +19,13 @@ This repository documents the architecture, deployment configurations, standard 
 
 ## Network & Service Inventory
 
-| Service / Host                    | Internal IP / Port         | Storage / Volume Mapping                                                     | Notes                                 |
-| --------------------------------- | -------------------------- | ---------------------------------------------------------------------------- | ------------------------------------- |
-| ***Proxmox VE Host***             | `192.168.100.5:8006`       | Local LVM / Thin Pool                                                        | Type-1 Hypervisor & VM Snapshots      |
-| ***Ubuntu Server (`ubuntusvr`)*** | `192.168.100.30:22`        | `/` (Root OS) + `/DATA`                                                      | Main application VM                   |
-| ***Audiobookshelf***              | `:13378`                   | `/DATA/Media/Audiobooks` → `/audiobooks`  <br>`/DATA/Media/Books` → `/books` | Separate libraries for audio vs. PDFs |
-| **FileBrowser**                   | `:8080` _(adjust to port)_ | `/DATA` → `/srv`                                                             | Direct web access to server storage   |
-| **Jellyfin**                      | `:8090`                    |                                                                              |                                       |
+| Service / Host                    | Internal IP / Port         | Storage / Volume Mapping                                                     | Notes                                               |
+| --------------------------------- | -------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------- |
+| ***Proxmox VE Host***             | `192.168.100.5:8006`       | Local LVM / Thin Pool                                                        | Type-1 Hypervisor & VM Snapshots                    |
+| ***Ubuntu Server (`ubuntusvr`)*** | `192.168.100.30:22`        | `/` (Root OS) + `/DATA`                                                      | Main application VM                                 |
+| ***Audiobookshelf***              | `:13378`                   | `/DATA/Media/Audiobooks` → `/audiobooks`  <br>`/DATA/Media/Books` → `/books` | Separate libraries for audio vs. PDFs               |
+| **FileBrowser**                   | `:8080` _(adjust to port)_ | `/DATA` → `/srv`                                                             | Direct web access to server storage                 |
+| **Jellyfin**                      | `:8090`                    | `/DATA/Media/Movies`                                                         | Separate libraries for movies and Tv shows (series) |
 ## SOP-01: Adding New Containerized Services & Storage
 
 1. Provision dedicated host directories under `/DATA/Media/` or `/DATA/AppData/` to keep application data separated from OS files.
