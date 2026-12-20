@@ -1,0 +1,1 @@
+This repository documents the architecture, deployment configurations, standard operating procedures (SOPs), and incident troubleshooting logs for my personal Linux and virtualization homelab.
