@@ -52,11 +52,11 @@ sudo ufw allow 41641/udp
 
 1. **Confirm UFW rules are active:**
     
-    ```
+```
     sudo ufw status verbose
-    ```
-    
-    _Expected:_ Both `Anywhere on tailscale0` (`ALLOW IN`) and `41641/udp` (`ALLOW IN`) are listed.
+```
+
+Expected: Both `Anywhere on tailscale0` (`ALLOW IN`) and `41641/udp` (`ALLOW IN`) are listed.
     
 2. **Confirm `tailscaled` is running and connected:**
     
