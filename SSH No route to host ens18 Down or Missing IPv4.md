@@ -1,6 +1,7 @@
 
 # INC 03: Cant access ubuntu server via ssh
 ## Summary
+**Date:** 2026-12-21
 - **Affected Host:** `ubuntusrv` (Ubuntu Server VM, interface `ens18`)
 - **Client Host:** `debian` (Debian 13 workstation)
 - **Target Address:** `192.168.100.30` (SSH port `22`)
